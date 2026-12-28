@@ -1,0 +1,77 @@
+{
+  "first_index": 5911,
+  "first": {
+    "age": 51.0,
+    "annual_income": 3559.0,
+    "spending_score": 52.0,
+    "debt_ratio": 0.84,
+    "credit_card_count": 1.0,
+    "overdue_count_6m": 0.0
+  },
+  "first_scores": {
+    "normal": 0.0,
+    "rules": 1.0,
+    "logistic": 0.4679519903654867,
+    "rf": 0.2142352023204314
+  },
+  "importance": {
+    "age": 0.04233037915249199,
+    "annual_income": 0.4916176811235701,
+    "spending_score": 0.04933558842637006,
+    "debt_ratio": 0.16652086727497303,
+    "credit_card_count": 0.024533171519717175,
+    "overdue_count_6m": 0.22566231250287766
+  },
+  "calibration": [
+    {
+      "lower": 0.0,
+      "n": 1304,
+      "positive": 7
+    },
+    {
+      "lower": 0.1,
+      "n": 156,
+      "positive": 13
+    },
+    {
+      "lower": 0.2,
+      "n": 90,
+      "positive": 11
+    },
+    {
+      "lower": 0.3,
+      "n": 65,
+      "positive": 6
+    },
+    {
+      "lower": 0.4,
+      "n": 55,
+      "positive": 15
+    },
+    {
+      "lower": 0.5,
+      "n": 47,
+      "positive": 13
+    },
+    {
+      "lower": 0.6,
+      "n": 52,
+      "positive": 25
+    },
+    {
+      "lower": 0.7,
+      "n": 80,
+      "positive": 45
+    },
+    {
+      "lower": 0.8,
+      "n": 103,
+      "positive": 68
+    },
+    {
+      "lower": 0.9,
+      "n": 48,
+      "positive": 37
+    }
+  ]
+}
