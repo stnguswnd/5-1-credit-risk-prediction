@@ -3,6 +3,7 @@ __pycache__/
 .env*
 local/
 *.csv
+!/finance_data.csv
 *.pkl
 *.npz
 *.pyc

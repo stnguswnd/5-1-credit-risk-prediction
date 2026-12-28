@@ -159,7 +159,7 @@ python -m venv .venv
 .venv/Scripts/Activate.ps1
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python data_gen.py
+if (-not (Test-Path finance_data.csv)) { python data_gen.py }
 python main.py baseline
 python main.py regression
 python main.py classification
@@ -183,7 +183,7 @@ git ls-files '*.csv'
 - `python main.py verify`는 예측표와 전달 묶음이 있으면 재학습 없이 점수 범위, 행 순서, 성능표, 혼동행렬, 해시와 첫 10행의 확률을 확인한다.
 - `local/m23/`의 `finance_data.csv`, `split.npz`, `rf_pipeline.pkl`, `manifest.json`을 다음 과제의 같은 경로에 놓는다. Windows의 CSV는 CRLF 줄바꿈을 유지한다. 외부 pickle로 교체하지 않는다.
 
-[재현 설정](reports/model_recipe.json)에 모델·분할 해시와 비교할 확률이 있다. CSV, NPZ, PKL은 Git 추적에서 제외했다. SMOTE, 파생변수 변환기, 학습곡선은 적용하지 않았다.
+[재현 설정](reports/model_recipe.json)에 모델·분할 해시와 비교할 확률이 있다. 로컬 `main`에는 [가상 고객 10,000명의 원본 CSV](finance_data.csv)를 포함했다. CSV 업로드를 금지한 과제 제출용 `submission` 브랜치에서는 `python data_gen.py`로 같은 파일을 만든다. 나머지 CSV, NPZ, PKL은 Git 추적에서 제외했다. SMOTE, 파생변수 변환기, 학습곡선은 적용하지 않았다.
 
 ## 자주 묻는 질문
 
