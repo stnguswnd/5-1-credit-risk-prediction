@@ -21,7 +21,7 @@ def train(x,y):
     forest = build(RandomForestClassifier(random_state=42,class_weight='balanced'))
     search = GridSearchCV(forest, GRID, scoring='f1', cv=cv, refit=True, n_jobs=2,
                           pre_dispatch=2, error_score='raise', verbose=1).fit(x,y)
-    lr = build(LogisticRegression(class_weight='balanced', max_iter=1000)).fit(x,y)
+    lr = build(LogisticRegression(class_weight='balanced', max_iter=1000, random_state=42)).fit(x,y)
     records = [dict(params=params, mean_f1=float(search.cv_results_['mean_test_score'][i]),
                     folds=[float(search.cv_results_[f'split{k}_test_score'][i]) for k in range(5)])
                for i,params in enumerate(search.cv_results_['params'])]

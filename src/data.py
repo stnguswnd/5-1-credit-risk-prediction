@@ -10,10 +10,18 @@ TARGETS = ['credit_score', 'is_overdue']
 LOCAL = Path('local')
 REPORT = Path('reports')
 RAW = Path('finance_data.csv')
+# Reference output of the supplied seed-42 generator, with LF line endings.
+SOURCE_LF_SHA256 = '4ddf83dd154ee23bb2374a2bbc1aa56d537ef7ad5114c2f162078756542fe1a2'
 
 
 def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def check_source(path):
+    canonical = Path(path).read_bytes().replace(b'\r\n', b'\n')
+    if hashlib.sha256(canonical).hexdigest() != SOURCE_LF_SHA256:
+        raise ValueError('expected unmodified finance_data.csv from data_gen.py with seed 42')
 
 
 def dump(path, obj):
@@ -33,6 +41,7 @@ def check_split(train, test, n):
 
 
 def load(create=False):
+    check_source(RAW)
     df = pd.read_csv(RAW)
     if list(df) != FEATURES + TARGETS or df.shape != (10000,8) or df.isna().any().any():
         raise ValueError('source schema or missing value mismatch')

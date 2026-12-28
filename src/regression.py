@@ -24,7 +24,7 @@ def train(x,y):
         name = cls.__name__
         path = []
         for alpha in ALPHAS:
-            model = build(cls(alpha=alpha))
+            model = build(cls(alpha=alpha, random_state=42))
             with warnings.catch_warnings(record=True) as logs:
                 warnings.simplefilter('always')
                 scores = -cross_val_score(model,x,y,cv=KFold(5,shuffle=True,random_state=42),
