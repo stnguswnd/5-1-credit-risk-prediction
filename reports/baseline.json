@@ -1,0 +1,19 @@
+{
+  "rows": 10000,
+  "columns": 8,
+  "missing": 0,
+  "sha256": "dde3ff74f43d2cba5a5f2b11a219292eae187dac3673f2cbc2753bfb95c5f4b8",
+  "positive": 1201,
+  "fraction": 0.1201,
+  "quantile": 292.0,
+  "threshold": 2,
+  "train_positive": 961,
+  "train_counts": [
+    3243,
+    2932,
+    1395,
+    390,
+    37,
+    3
+  ]
+}
