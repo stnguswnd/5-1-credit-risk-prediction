@@ -11,7 +11,7 @@
   "first_scores": {
     "normal": 0.0,
     "rules": 1.0,
-    "logistic": 0.4679519903654867,
+    "logistic": 0.46795199036548696,
     "rf": 0.2142352023204314
   },
   "importance": {

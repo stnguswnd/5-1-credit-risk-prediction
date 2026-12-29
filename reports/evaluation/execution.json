@@ -1,0 +1,51 @@
+[
+  {
+    "step": "tests",
+    "command": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction/.venv/bin/python -m unittest discover -s tests -v",
+    "cwd": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction",
+    "exit_code": 0,
+    "seconds": 2.255626916885376
+  },
+  {
+    "step": "data_generation",
+    "command": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction/.venv/bin/python /home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction/data_gen.py",
+    "cwd": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction/local/evaluation_generated",
+    "exit_code": 0,
+    "seconds": 0.19395995140075684
+  },
+  {
+    "step": "baseline",
+    "command": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction/.venv/bin/python main.py baseline",
+    "cwd": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction",
+    "exit_code": 0,
+    "seconds": 0.725034236907959
+  },
+  {
+    "step": "regression",
+    "command": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction/.venv/bin/python main.py regression",
+    "cwd": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction",
+    "exit_code": 0,
+    "seconds": 1.2589380741119385
+  },
+  {
+    "step": "classification",
+    "command": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction/.venv/bin/python main.py classification",
+    "cwd": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction",
+    "exit_code": 0,
+    "seconds": 21.66229510307312
+  },
+  {
+    "step": "export",
+    "command": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction/.venv/bin/python main.py export",
+    "cwd": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction",
+    "exit_code": 0,
+    "seconds": 0.6546323299407959
+  },
+  {
+    "step": "verify",
+    "command": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction/.venv/bin/python main.py verify",
+    "cwd": "/home/alex/Desktop/cody_workspace/5-1-credit-risk-prediction",
+    "exit_code": 0,
+    "seconds": 0.6684603691101074
+  }
+]

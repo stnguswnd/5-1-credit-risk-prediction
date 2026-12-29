@@ -1,5 +1,7 @@
 # 대출을 해줘도 될지 AI가 대신 판단해주는 시스템 만들기
 
+[평가항목별 상세 답변·실제 코드·재실행 결과](평가항목.md)
+
 가상 고객 1만 명의 정보로 신용 점수를 추정하고 연체 여부를 예측했다. 사람이 정한 규칙과 학습한 모델을 같은 시험 데이터로 비교했다.
 
 **핵심 결과**　신용 점수 평균 절대 오차 약 24점 · 연체 예측 F1은 규칙 0.4531, 랜덤 포레스트 0.6596
@@ -260,3 +262,7 @@ AUC는 위험 순서를, F1은 여기서 정한 0.5 기준으로 분류한 결�
 - 데이터 불균형 문제 해결을 위한 리샘플링 및 가중치 조정 방식을 설명할 수 있다.
 
 </details>
+
+## 2026-12-29 재실행
+
+Linux/Python 3.10.12에서 고정 requirements로 8개 테스트 및 전체 학습·내보내기·검산을 완료했습니다. [실행 기록](reports/evaluation/execution.json)과 [평가 답변](평가항목.md)을 참고하세요. `python3 -m venv .venv`에 필요한 ensurepip가 없으면 기존 `uv`로 `uv venv .venv --python python3`, `uv pip install --python .venv/bin/python -r requirements.txt`를 실행할 수 있습니다.

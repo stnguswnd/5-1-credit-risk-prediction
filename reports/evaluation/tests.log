@@ -1,0 +1,13 @@
+test_indexed_predictions_and_invalid_scores (test_models.Models) ... ok
+test_leak (test_models.Models) ... ok
+test_preprocessing (test_models.Models) ... ok
+test_source_before_first_split (test_models.Models) ... ok
+test_split (test_models.Models) ... ok
+test_thresholds (test_models.Models) ... ok
+test_tied_auc (test_models.Models) ... ok
+test_verify_rejects_reordered_test_rows (test_models.Models) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.033s
+
+OK

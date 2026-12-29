@@ -1,0 +1,67 @@
+{
+  "generator": "data_gen.py seed 42, income floor 1500, lower 15% and U > 0.2",
+  "sha256": {
+    "finance_data.csv": "dde3ff74f43d2cba5a5f2b11a219292eae187dac3673f2cbc2753bfb95c5f4b8",
+    "split.npz": "f717347ab9de6717a433a2a92d78eb321981d5639c51f8eacb909443b23f8edf",
+    "rf_pipeline.pkl": "045ad72e2c3dae1746fa6b53c9df79d4d4c8405a772a6c9bc7c9552bd78bc281"
+  },
+  "features": [
+    "age",
+    "annual_income",
+    "spending_score",
+    "debt_ratio",
+    "credit_card_count",
+    "overdue_count_6m"
+  ],
+  "classes": [
+    0,
+    1
+  ],
+  "test_indices": [
+    5911,
+    3120,
+    8838,
+    8399,
+    6896,
+    2001,
+    3220,
+    8156,
+    2813,
+    7174
+  ],
+  "probabilities": [
+    0.2142352023204314,
+    0.1003546707034728,
+    0.09623916137870836,
+    0.0050854875519621215,
+    0.8954756054851749,
+    0.10112512287930063,
+    0.854108651640719,
+    0.0,
+    0.0,
+    0.0022434344722080564
+  ],
+  "versions": {
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "matplotlib": "3.10.7"
+  },
+  "best_params": {
+    "max_depth": null,
+    "min_samples_leaf": 5,
+    "n_estimators": 200
+  },
+  "settings": {
+    "random_state": 42,
+    "class_weight": "balanced",
+    "folds": 5,
+    "scoring": "f1",
+    "threshold": 0.5,
+    "train": 8000,
+    "test": 2000,
+    "shuffle": true,
+    "preprocessing": "median + StandardScaler"
+  }
+}
